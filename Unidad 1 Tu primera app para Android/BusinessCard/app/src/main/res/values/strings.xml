@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BusinessCard</string>
+    <string name="full_name">Biaani Ivonne</string>
+    <string name="title">Android Developer Extraordinaire</string>
+    <string name="phone">9515786908</string>
+    <string name="social">@biaaniIvon</string>
+    <string name="email">biaani_13@hotmail.com</string>
+</resources>

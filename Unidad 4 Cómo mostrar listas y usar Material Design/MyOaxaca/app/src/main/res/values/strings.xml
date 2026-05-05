@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">My Oaxaca</string>
+
+    <!-- Categorías -->
+    <string name="category_restaurants">Restaurantes</string>
+    <string name="category_cafes">Cafeterías</string>
+    <string name="category_tourist">Lugares Turísticos</string>
+    <string name="category_parks">Parques</string>
+
+    <!-- Restaurantes -->
+    <string name="rest_casa_oaxaca">Casa Oaxaca</string>
+    <string name="rest_casa_oaxaca_desc">Restaurante icónico del chef Alejandro Ruiz, con cocina oaxaqueña contemporánea en el centro histórico.</string>
+
+    <string name="rest_danzantes">Los Danzantes</string>
+    <string name="rest_danzantes_desc">Cocina tradicional oaxaqueña con mezcales artesanales en un ambiente elegante y acogedor.</string>
+
+    <string name="rest_biznaga">La Biznaga</string>
+    <string name="rest_biznaga_desc">Restaurante de cocina mexicana en un hermoso patio colonial, ideal para probar los sabores locales.</string>
+
+    <string name="rest_zandunga">Zandunga</string>
+    <string name="rest_zandunga_desc">Especialidades del Istmo de Tehuantepec con sabores únicos y ambiente familiar auténtico.</string>
+
+    <!-- Cafeterías -->
+    <string name="cafe_brujula">Café Brújula</string>
+    <string name="cafe_brujula_desc">El café más famoso de Oaxaca, conocido por su chocolate caliente y sus granos de café orgánico local.</string>
+
+    <string name="cafe_itanoni">Itanoni</string>
+    <string name="cafe_itanoni_desc">Cafetería especializada en bebidas y alimentos a base de maíz nativo oaxaqueño.</string>
+
+    <string name="cafe_cuiles">Café Los Cuiles</string>
+    <string name="cafe_cuiles_desc">Acogedor café en el centro con excelente café de olla y pastelería artesanal oaxaqueña.</string>
+
+    <string name="cafe_negro">Negro Café</string>
+    <string name="cafe_negro_desc">Café moderno con los mejores espressos de la ciudad y un ambiente tranquilo para trabajar.</string>
+
+    <!-- Turísticos -->
+    <string name="tour_monte_alban">Monte Albán</string>
+    <string name="tour_monte_alban_desc">Zona arqueológica zapoteca declarada Patrimonio de la Humanidad, con impresionantes vistas del valle.</string>
+
+    <string name="tour_santo_domingo">Ex Convento de Santo Domingo</string>
+    <string name="tour_santo_domingo_desc">Magnífico templo barroco del siglo XVI, uno de los más bellos de América Latina.</string>
+
+    <string name="tour_textil">Museo Textil de Oaxaca</string>
+    <string name="tour_textil_desc">Museo dedicado a preservar y exhibir los textiles artesanales de las comunidades oaxaqueñas.</string>
+
+    <string name="tour_hierve">Hierve el Agua</string>
+    <string name="tour_hierve_desc">Formaciones rocosas petrificadas que parecen cascadas congeladas, con albercas naturales de agua mineral.</string>
+
+    <!-- Parques -->
+    <string name="park_etnobotanico">Jardín Etnobotánico</string>
+    <string name="park_etnobotanico_desc">Jardín único que preserva la flora nativa de Oaxaca dentro del Ex Convento de Santo Domingo.</string>
+
+    <string name="park_llano">Parque El Llano</string>
+    <string name="park_llano_desc">El parque más querido de los oaxaqueños, ideal para descansar bajo sus frondosos árboles centenarios.</string>
+
+    <string name="park_fortin">Cerro del Fortín</string>
+    <string name="park_fortin_desc">Cerro con mirador panorámico de la ciudad, sede de la Guelaguetza y con acceso a pie o en teleférico.</string>
+
+    <string name="park_juarez">Parque Juárez</string>
+    <string name="park_juarez_desc">Parque tranquilo cerca del centro histórico, perfecto para pasear y disfrutar del clima oaxaqueño.</string>
+
+    <!-- UI -->
+    <string name="back_button">Regresar</string>
+    <string name="recommendations_for">Recomendaciones</string>
+</resources>

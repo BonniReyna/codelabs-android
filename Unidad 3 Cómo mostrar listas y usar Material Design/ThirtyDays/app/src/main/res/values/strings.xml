@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">30 Days of Cars</string>
+
+    <string name="day1_title">Ferrari 488</string>
+    <string name="day1_description">El Ferrari 488 es una obra maestra italiana con motor V8 biturbo de 660 CV. Su diseño aerodinámico lo convierte en uno de los más bellos de la historia.</string>
+
+    <string name="day2_title">Lamborghini Huracán</string>
+    <string name="day2_description">El Huracán combina tecnología de Fórmula 1 con un diseño agresivo. Su motor V10 produce 610 CV y acelera de 0 a 100 en 3.2 segundos.</string>
+
+    <string name="day3_title">Porsche 911</string>
+    <string name="day3_description">El 911 es el ícono más reconocible de Porsche. Con más de 60 años de historia, sigue siendo referencia en rendimiento y elegancia.</string>
+
+    <string name="day4_title">Ford Mustang</string>
+    <string name="day4_description">El Mustang es el muscle car americano por excelencia. Desde 1964 ha representado la libertad y el poder en las carreteras.</string>
+
+    <string name="day5_title">Chevrolet Corvette</string>
+    <string name="day5_description">El Corvette C8 marcó historia al mover su motor al centro. Con 495 CV es el deportivo americano más accesible y emocionante.</string>
+
+    <string name="day6_title">McLaren 720S</string>
+    <string name="day6_description">El 720S redefine los límites de la ingeniería británica. Su chasis de fibra de carbono y motor V8 lo hacen increíblemente ligero y rápido.</string>
+
+    <string name="day7_title">Aston Martin DB11</string>
+    <string name="day7_description">El DB11 combina elegancia británica con rendimiento deportivo. Es el gran turismo perfecto para recorrer Europa en estilo.</string>
+
+    <string name="day8_title">Bugatti Chiron</string>
+    <string name="day8_description">El Chiron es el hipercarro más exclusivo del mundo. Su motor W16 de 1500 CV lo lleva de 0 a 100 en menos de 2.5 segundos.</string>
+
+    <string name="day9_title">Pagani Huayra</string>
+    <string name="day9_description">El Huayra es una obra de arte rodante. Cada pieza es fabricada a mano en Italia con materiales de titanio y fibra de carbono.</string>
+
+    <string name="day10_title">Koenigsegg Agera</string>
+    <string name="day10_description">El Agera RS ostentó el récord de velocidad máxima con 447 km/h. La marca sueca representa la cúspide de la ingeniería automotriz.</string>
+
+    <string name="day11_title">Nissan GT-R</string>
+    <string name="day11_description">El GT-R, apodado Godzilla, es el deportivo japonés más temido. Su tracción total y motor biturbo lo hacen imparable en cualquier curva.</string>
+
+    <string name="day12_title">Toyota Supra</string>
+    <string name="day12_description">La Supra es la leyenda japonesa que nunca muere. La versión A90 colaboración con BMW trae un motor de 340 CV lleno de carácter.</string>
+
+    <string name="day13_title">Mazda RX-7</string>
+    <string name="day13_description">El RX-7 es único por su motor rotativo Wankel. Ligero, equilibrado y con un sonido inconfundible que lo hace especial entre los entusiastas.</string>
+
+    <string name="day14_title">Honda NSX</string>
+    <string name="day14_description">El NSX original demostró que Japón podía competir con Europa. La versión actual es un híbrido de 573 CV con tracción total eléctrica.</string>
+
+    <string name="day15_title">BMW M3</string>
+    <string name="day15_description">El M3 es la referencia de los sedán deportivos. Generación tras generación ha combinado practicidad diaria con rendimiento en pista.</string>
+
+    <string name="day16_title">Mercedes AMG GT</string>
+    <string name="day16_description">El AMG GT es la respuesta alemana al 911. Con su motor V8 biturbo delantero y trasero, ofrece una experiencia de conducción brutal.</string>
+
+    <string name="day17_title">Audi R8</string>
+    <string name="day17_description">El R8 es el superdeportivo más accesible de la clase. Su motor V10 aspirado naturalmente produce un sonido que eriza la piel.</string>
+
+    <string name="day18_title">Dodge Viper</string>
+    <string name="day18_description">El Viper es el deportivo más salvaje de América. Su motor V10 de 645 CV sin ayudas electrónicas lo convierte en un reto para cualquier piloto.</string>
+
+    <string name="day19_title">Alfa Romeo 4C</string>
+    <string name="day19_description">El 4C demuestra que la pasión italiana no necesita mucha potencia. Con solo 900 kg y 240 CV es pura diversión en estado puro.</string>
+
+    <string name="day20_title">Lotus Evora</string>
+    <string name="day20_description">Lotus siempre apostó por el peso ligero sobre la potencia bruta. El Evora es el gran turismo perfecto para los puristas de la conducción.</string>
+
+    <string name="day21_title">Jaguar F-Type</string>
+    <string name="day21_description">El F-Type es el deportivo británico más emocionante en décadas. Su escape trasero produce uno de los sonidos más dramáticos del mundo automotriz.</string>
+
+    <string name="day22_title">Maserati GranTurismo</string>
+    <string name="day22_description">El GranTurismo combina el lujo italiano con el placer de conducir. Su motor V8 Ferrari y su diseño eterno lo convierten en un clásico moderno.</string>
+
+    <string name="day23_title">Bentley Continental GT</string>
+    <string name="day23_description">El Continental GT es el gran turismo definitivo. Capaz de cubrir miles de kilómetros en máximo confort y llegar a 333 km/h.</string>
+
+    <string name="day24_title">Rolls Royce Wraith</string>
+    <string name="day24_description">El Wraith es el coupé más poderoso de Rolls Royce. Su techo estrellado interior y motor V12 de 624 CV definen el lujo sin límites.</string>
+
+    <string name="day25_title">Tesla Model S Plaid</string>
+    <string name="day25_description">El Model S Plaid demostró que los eléctricos pueden ser los más rápidos. Con 1020 CV eléctricos hace el 0 a 100 en menos de 2 segundos.</string>
+
+    <string name="day26_title">Rimac Nevera</string>
+    <string name="day26_description">El Nevera es el hipercarro eléctrico croata que cambió todo. Con 1914 CV y 412 km/h es el carro de producción más rápido del mundo.</string>
+
+    <string name="day27_title">Porsche Taycan</string>
+    <string name="day27_description">El Taycan llevó la filosofía Porsche al mundo eléctrico. Maneja como un 911 pero sin emitir una sola gota de combustible.</string>
+
+    <string name="day28_title">Ferrari LaFerrari</string>
+    <string name="day28_description">La LaFerrari es el hipercarro híbrido de Maranello. Con 963 CV combinados es la Ferrari de calle más potente jamás construida.</string>
+
+    <string name="day29_title">Lamborghini Sián</string>
+    <string name="day29_description">El Sián es el primer Lamborghini híbrido de la historia. Su supercondensador junto al V12 de 785 CV representa el futuro de Sant\'Agata.</string>
+
+    <string name="day30_title">McLaren P1</string>
+    <string name="day30_description">El P1 cierra nuestra lista como uno de los tres grandes hipercarros de la década. Su sistema híbrido de 916 CV redefine lo que un carro puede hacer.</string>
+</resources>
